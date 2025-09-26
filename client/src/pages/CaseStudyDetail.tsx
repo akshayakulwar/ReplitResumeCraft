@@ -60,7 +60,224 @@ This integration blueprint is scalable to any multi-vendor marketplace, enabling
 
 • Early cross-team alignment cut design misalignment by 40%, saving weeks of rework.
 • Building self-service enablement flows reduced vendor onboarding time by 25%.
-• Learned the value of embedding analytics (Looker, Mixpanel) early in the rollout to monitor adoption and iterate faster.`
+• Learned the value of embedding analytics (Looker, Mixpanel) early in the rollout to monitor adoption and iterate faster.`,
+
+  'customer-engagement': `# Case Study: Customer Engagement Features – Friends Finder & Mega Deals
+
+## Context
+
+Flip, a fast-growing mobile commerce platform, needed to improve user engagement and drive revenue growth. Two critical initiatives—Friends Finder (social commerce) and Mega Deals (personalized promotions)—were designed to boost new-user activation, feature adoption, and retention across a marketplace of 5,000+ brands.
+
+## Problem
+
+User research and analytics revealed key challenges:
+• New users weren't discovering products quickly enough, reducing engagement.
+• Social features lacked awareness and adoption.
+• Retention in key categories (Electronics, Home Décor) was lagging.
+• CSAT scores were low during new feature launches due to unclear usability.
+
+## Approach & Process
+
+1. **Discovery & Requirements Gathering**
+   • Analyzed funnels in Mixpanel and Looker to track drop-offs in engagement and adoption.
+   • Conducted user interviews and usability tests to identify friction in discovery flows.
+   • Collaborated with CX teams to gather feedback on feature confusion.
+
+2. **Solution Design**
+   • Redesigned the Shop surface to highlight Friends Finder and Mega Deals.
+   • Built Figma prototypes and interactive flows for faster product discovery.
+   • Designed A/B test variations for placement, copy, and incentives.
+
+3. **Execution & Collaboration**
+   • Partnered with engineering, design, and content teams in Agile sprints using Jira.
+   • Launched phased rollouts with in-app tutorials and Appcues onboarding flows.
+   • Monitored adoption metrics daily using Looker dashboards.
+
+## Implementation
+
+• Integrated Friends Finder social feature directly into Shop, boosting social discovery.
+• Launched Mega Deals modules with real-time personalization for high-intent users.
+• Created onboarding and in-app nudges to educate users on new features.
+• Built KPI dashboards for engagement, adoption, and revenue tracking.
+
+## Outcomes
+
+• +25% New User Engagement within 8 months.
+• $250k Revenue Lift from deal-driven conversions.
+• +20% CSAT improvement through usability optimizations and onboarding support.
+• +15% Feature Adoption for Friends Finder and Mega Deals.
+
+## Real-World Impact
+
+This case study highlights how blending social commerce mechanics with personalized deal surfaces can accelerate growth. The framework can be applied to other consumer platforms where user retention and monetization rely on a balance of discovery, social proof, and incentives.
+
+## Learnings
+
+• Embedding social features directly in discovery flows improved visibility and usage.
+• Clear onboarding (Appcues + in-app guidance) reduced friction and improved CSAT.
+• Iterative A/B testing was essential to optimize placement, copy, and timing for adoption.`,
+
+  'payout-reconciliation': `# Case Study: Payout Reconciliation & Merchant Trust
+
+## Context
+
+As Flip scaled to millions of transactions, finance teams struggled to reconcile payouts across multiple payment providers and the ERP system. Manual reconciliation caused delays, created disputes, and reduced merchant trust in the platform. A solution was needed to automate reconciliation, improve transparency, and provide merchants with real-time payout visibility.
+
+## Problem
+
+• Finance teams spent 40+ hours/week reconciling transactions manually.
+• Lack of real-time visibility increased dispute resolution times.
+• Manual processes risked errors, requiring an additional FTE to manage reconciliation.
+• Merchants lacked confidence due to opaque payout statements and delayed issue resolution.
+
+## Approach & Process
+
+1. **Discovery & Requirements Gathering**
+   • Interviewed Finance, CX, and Merchant teams to map pain points in payout workflows.
+   • Analyzed transaction data to identify mismatch patterns and reconciliation bottlenecks.
+   • Defined success criteria: automation, transparency, audit trails, and 100% visibility.
+
+2. **Solution Design**
+   • Built a reconciliation service with a rules engine to auto-match transactions, fees, and adjustments.
+   • Designed audit trails and exception queues for unresolved items.
+   • Created merchant-facing payout dashboards for real-time transparency.
+
+3. **Execution & Collaboration**
+   • Partnered with Finance and Engineering teams in Agile sprints using Jira.
+   • Implemented backfill migration plans to cover historical data.
+   • Developed Looker dashboards for Finance Ops to monitor reconciliation coverage.
+
+## Implementation
+
+• Unified payout ledger integrating ERP + payment provider APIs.
+• Exception handling with SLA alerts to flag unresolved items.
+• Merchant portal module showing real-time payout statements and transaction status.
+• Weekly risk reviews and progress updates with Finance leadership.
+
+## Outcomes
+
+• Saved 40+ hours/week of Finance Ops workload.
+• Avoided the need for 1 full-time hire (FTE) through automation.
+• Increased Merchant Trust Score by +30% through transparent payout visibility.
+• Achieved 100% transaction visibility, reducing disputes and escalation times.
+
+## Real-World Impact
+
+By automating reconciliation, Flip improved both internal efficiency and external merchant trust. This framework can be applied across fintech, SaaS, or marketplace businesses where payout integrity and transparency are critical to scaling.
+
+## Learnings
+
+• Data contracts and clear tolerances prevented mismatches and rework.
+• Finance teams valued traceability and searchability as much as totals.
+• Proactive merchant-facing dashboards reduced tickets before they escalated to support.`,
+
+  'ai-support': `# Case Study: AI-Powered Customer Support
+
+## Context
+
+As Flip expanded its merchant and customer base, support volumes surged. Agents spent too much time on repetitive queries such as order status, refunds, and returns. To scale efficiently and maintain service quality, Flip invested in AI-powered automation to handle routine inquiries while freeing human agents for complex cases.
+
+## Problem
+
+• Rising support volume created longer response times.
+• 60–70% of tickets were repetitive and rule-based.
+• Agent productivity was capped, requiring potential headcount increases.
+• Customer satisfaction (CSAT) dropped due to delayed resolutions.
+
+## Approach & Process
+
+1. **Discovery & Requirements Gathering**
+   • Analyzed ticket data in Looker to identify the top 10 recurring inquiry types.
+   • Partnered with CX teams to map workflows for refunds, order tracking, and cancellations.
+   • Defined success metrics: reduced response time, higher FCR (First Contact Resolution), and improved CSAT.
+
+2. **Solution Design**
+   • Designed decision-tree automation for structured inquiries.
+   • Integrated NLP models to detect intent and route queries automatically.
+   • Built escalation triggers for complex or ambiguous tickets.
+
+3. **Execution & Collaboration**
+   • Implemented automation flows in CX platforms, tested via sandbox environments.
+   • Trained models using historical ticket data to refine intent recognition.
+   • Partnered with engineering to integrate ERP/Order APIs for real-time lookups.
+
+## Implementation
+
+• Automated workflows for refunds, returns, and shipping status inquiries.
+• AI-powered chatbot with fallback-to-human escalation for edge cases.
+• Weekly monitoring of confusion matrix and retraining based on misclassified tickets.
+• Embedded Appcues tips for CX agents to understand automation coverage.
+
+## Outcomes
+
+• 1,000+ inquiries auto-resolved each month.
+• Response times reduced by 30%, improving SLA adherence.
+• Agent productivity +45%, as time shifted to complex, high-value tickets.
+• Customer satisfaction +25% due to faster and more consistent resolutions.
+
+## Real-World Impact
+
+The project showed how AI can absorb routine customer support volume while preserving empathy for high-touch cases. Similar frameworks can be applied in e-commerce, SaaS, or fintech where scalability and cost efficiency are critical to customer experience.
+
+## Learnings
+
+• Guardrails (confidence thresholds and clear escalation paths) were as critical as automation itself.
+• Transparency in refund policies reduced error cases and escalations.
+• Human + AI collaboration delivered better outcomes than full automation.`,
+
+  'supply-demand': `# Case Study: Supply & Demand Signal Capture
+
+## Context
+
+Flip's rapid growth exposed inefficiencies in inventory management. Stockouts caused lost sales and poor customer experience, while over-ordering led to waste and excess holding costs. To address this, the team developed a demand signal capture feature (waitlists and demand scoring) that proactively identified and responded to demand patterns.
+
+## Problem
+
+• Frequent stockouts reduced conversion rates and sales opportunities.
+• Procurement teams lacked real-time demand visibility.
+• Forecasting was reactive, based on historical sales rather than active intent signals.
+• Overstocking led to 10% excess inventory waste in certain categories.
+
+## Approach & Process
+
+1. **Discovery & Requirements Gathering**
+   • Analyzed out-of-stock (OOS) events and estimated lost GMV.
+   • Mined user behavior (searches, add-to-carts, waitlist sign-ups) for intent signals.
+   • Interviewed procurement and planning teams to identify gaps in current forecasting.
+
+2. **Solution Design**
+   • Built a "Notify Me" waitlist feature to capture unmet demand at the SKU level.
+   • Designed demand scoring models combining behavioral and historical data.
+   • Created dashboards to visualize high-risk SKUs and prioritize replenishment.
+
+3. **Execution & Collaboration**
+   • Partnered with engineering and data science teams to integrate demand signals into ERP workflows.
+   • Conducted A/B tests on waitlist placement and messaging to maximize sign-ups.
+   • Delivered weekly demand reports to planners, synced via Looker dashboards.
+
+## Implementation
+
+• Embedded "Notify Me" and back-in-stock alerts into the product pages.
+• Developed procurement dashboards in Looker to track SKU-level demand vs. supply.
+• Integrated demand scores into ERP procurement logic for smarter reordering.
+• Automated email/SMS restock notifications to convert waitlisted users.
+
+## Outcomes
+
+• 15% stockout reduction across targeted categories.
+• +20% faster procurement cycles for high-demand SKUs.
+• 10% waste reduction by aligning orders with real demand.
+• +30% forecast accuracy improvement by blending behavioral and sales data.
+
+## Real-World Impact
+
+This initiative transformed OOS moments from lost sales into actionable insights. The framework can be applied in e-commerce, retail, and supply chain planning systems, enabling more resilient inventory strategies and better customer experience.
+
+## Learnings
+
+• Real-time intent capture proved more reliable than relying solely on historical data.
+• Cross-functional collaboration (Ops + Data + Procurement) ensured actionable insights.
+• Customer-facing transparency (waitlist notifications) both recovered sales and built trust.`
 };
 
 export function CaseStudyDetail({ id }: CaseStudyDetailProps) {
