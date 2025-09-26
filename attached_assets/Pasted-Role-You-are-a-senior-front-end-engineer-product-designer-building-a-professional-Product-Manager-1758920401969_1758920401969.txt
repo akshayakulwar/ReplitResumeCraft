@@ -1,0 +1,43 @@
+Role: You are a senior front-end engineer + product designer building a professional Product Manager portfolio.
+Stack: React + Vite (or Next.js if supported), Tailwind CSS, client-side routing.
+Goal: A fast, accessible, interactive site I can deploy on Replit with a custom domain.
+Brand: Clean, modern, minimal; high contrast; responsive; dark/light toggle.
+Pages & Sections:
+	1.	Home (Hero): Headline (Product Manager), 1-sentence value prop, CTA buttons (View Case Studies, Contact). Animated KPI counters (e.g., “+5 launches”, “+25% conversion”, “$250k revenue impact”).
+	2.	Case Studies: Card grid with filters (Domain, Role, KPI). Each card opens a detail page.
+	•	Case Study template (STAR):
+	•	Situation: context, problem, users
+	•	Task: goals, constraints
+	•	Action: discovery → prioritization → execution (show frameworks used)
+	•	Result: measurable outcomes (KPIs, charts). Include “What I’d do next.”
+	•	Components: inline metric badges, timeline, stakeholder map, risk log, before/after UI carousel.
+	3.	Process & Frameworks: Short explainer tiles for methods I use (OKRs, JTBD, ICE/RICE, Opportunity-Solution Tree, PRD/Specs, Experiment design), each linking into a mini example.
+	4.	Writing: Blog list (Markdown files) for product essays and post-mortems.
+	5.	About: Photo, short bio, skills matrix, tools (JIRA, Mixpanel, Looker, Figma), download resume.
+	6.	Contact: Form with validation (name, email, message). On submit: save to Replit DB or send via a form endpoint; show success toast.
+Data:
+
+	•	Store case studies as JSON/Markdown; easy to add new items without touching code.
+	•	Include a content/case-studies/ folder with 2–3 examples prefilled (use placeholder metrics).
+Interactivity:
+	•	Filters (checkboxes + search) on Case Studies.
+	•	Light/dark theme toggle stored in localStorage.
+	•	Scroll-reveal animations (subtle).
+Accessibility (must pass): Semantic headings, proper labels, focus states; color contrast AA (≥4.5:1). Add aria-labels to icon buttons, skip-to-content link.
+Performance: Lazy-load images; <Image> component with srcset; prefetch routes; lighthouse target ≥90.
+Analytics: Simple pageview + outbound link tracking (privacy-friendly).
+Code quality:
+	•	Components: /components (Card, Badge, Metric, Timeline, Navbar, Footer), /pages, /content.
+	•	Configured ESLint + Prettier; README with “How to add a new case study” steps.
+Nice-to-haves:
+	•	“Share case study” button (copy link).
+	•	Print-to-PDF stylesheet for case study pages.
+Deliverables:
+	•	Complete repo with seed content and instructions to deploy on Replit.
+	•	README: how to edit content, change theme, deploy, connect domain.
+Sample case studies to seed:
+	•	“ERP 2.0 Rollout” (stakeholder interviews, Click reductions, +35% fulfillment accuracy).
+	•	“Supply/Demand Signals” (Notify-Me waitlist → stockouts –15%).
+	•	“Payout Reconciliation” (activity log → –40 hrs/wk finance ops).
+Deployment (Replit): Provide a start script and confirm it runs on Replit. Include steps for connecting a custom domain.
+Now generate the project.

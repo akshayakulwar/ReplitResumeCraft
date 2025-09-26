@@ -1,0 +1,116 @@
+AKSHAY AKULWAR
+
+United States | +1 (213) 344-6624 | akshay.akulwar4@gmail.com | LinkedIn
+
+⸻
+
+Professional Summary
+
+Product Manager with 6+ years of experience across B2B SaaS and B2C commerce, skilled at taking products from discovery → execution → adoption. Blends data-driven decision making, cross-functional collaboration, and customer journey insights to build scalable platforms and features. Experienced in launching ERP systems, mobile commerce, and fintech integrations that improved reliability, reduced operational inefficiencies, and drove measurable growth.
+
+⸻
+
+Case Study Highlights (Portfolio-Ready)
+
+1. ERP 2.0 Rollout & Shopify Integration
+
+Challenge: Flip’s legacy ERP was unstable and not scalable enough to onboard thousands of merchants and SKUs.
+Actions:
+	•	Partnered with engineering, design, and operations to rebuild ERP modules for vendor onboarding, order flow, and finance reconciliation.
+	•	Integrated Shopify via Canal & Convictional, enabling direct supplier onboarding and order-to-cash automation.
+	•	Documented processes in Confluence, mapped flows in Miro, and managed rollouts via Agile sprints in Jira.
+Results:
+	•	Onboarded 5,000+ brands and 300k+ SKUs in 15 months.
+	•	Reduced PO errors by 20% and boosted fulfillment accuracy by 35%.
+	•	Established ERP as the system of record for finance and operations.
+
+⸻
+
+2. Customer Engagement Features (Friends Finder, Mega Deals)
+
+Challenge: User engagement on Flip’s mobile commerce app needed a boost during holiday and high-volume sales periods.
+Actions:
+	•	Designed and tested Friends Finder (social shopping) and Mega Deals (dynamic discounts) based on merchant feedback and behavioral analytics in Mixpanel.
+	•	Partnered with data science to run A/B tests, track CTRs, and optimize user journeys.
+	•	Evangelized features through Appcues in-app guides, tutorials, and Loom demos, ensuring merchant adoption.
+Results:
+	•	Increased new user engagement by 25%.
+	•	Added $250k in revenue lift during holiday promotions.
+	•	Boosted CSAT by 20% and feature adoption by 15% across 2,000+ merchants.
+
+⸻
+
+3. Payout Reconciliation & Merchant Trust
+
+Challenge: Vendors demanded transaction IDs for reconciliation, but Flip’s ERP couldn’t generate them without heavy re-architecture.
+Actions:
+	•	Ran joint workshops with finance, engineering, and vendor groups to uncover root pain point.
+	•	Designed a Payout Activity Log showing real-time payout and order flow visibility.
+	•	Validated with UAT alongside finance and vendor pilot groups before rollout.
+Results:
+	•	Saved 40+ hours/week of finance team reconciliation time.
+	•	Avoided need for an additional hire in finance operations.
+	•	Restored merchant trust by providing real-time transparency into millions of transactions.
+
+⸻
+
+4. AI-Powered Customer Support Workflows
+
+Challenge: Customer support response times were slow, and high inquiry volumes were overwhelming CX agents.
+Actions:
+	•	Partnered with CX and engineering to design AI-driven chat automation and refund logic using NLP models and decision trees.
+	•	Integrated workflows into Flip’s support stack, tested with UAT to handle exceptions and escalation paths.
+Results:
+	•	Auto-resolved 1,000+ monthly inquiries.
+	•	Reduced average response time by 30%.
+	•	Significantly improved user satisfaction scores post-resolution.
+
+⸻
+
+5. Supply & Demand Signal Capture
+
+Challenge: Stockouts on high-demand products and waste from expiry-prone SKUs were hurting both customers and vendors.
+Actions:
+	•	Added “Notify Me” waitlist feature to capture real-time demand.
+	•	Integrated supplier lead-time windows, safety stock rules, and expiry-driven logic into ERP forecasting.
+	•	Shifted warehouse logic to first-expiry-first-out (FEFO) shipments.
+Results:
+	•	Stockouts dropped by 15% across top 100 SKUs.
+	•	Procurement speed improved by 20%.
+	•	Waste from expired products decreased by 10%.
+
+⸻
+
+Earlier Roles at Flip (2019–2022)
+
+Senior Product Analyst – Mobile & Analytics Solutions
+	•	Built Mixpanel dashboards to analyze product trends, boosting new user views by 25%.
+	•	Partnered with marketing to design precision campaigns, driving 22% uplift in retention.
+	•	Led UAT for order flow fixes, cutting 95% of critical bugs pre-launch.
+
+Product & Operations Analyst – Commerce Systems
+	•	Created KPI dashboards in Looker to track bottlenecks, improving scalability by 20%.
+	•	Partnered with Product Manager on project planning in MS Project, improving delivery timelines by 25%.
+
+⸻
+
+Skills & Tools
+	•	Product Management: Roadmapping, Discovery Interviews, PRDs, A/B Testing, Experiment Design, Agile Sprints
+	•	Analytics: SQL, Looker, Mixpanel, Tableau
+	•	Collaboration & Ops: Jira, Confluence, Miro, MS Project, Google Workspace
+	•	Design & Adoption: Figma, Appcues, Loom
+	•	Domains: E-commerce, SaaS, Supply Chain Systems, FinTech, AI Automation
+
+⸻
+
+Education
+	•	University of Southern California (USC) – MS, Industrial & Systems Engineering (2017–2019)
+	•	G.H. Raisoni College of Engineering (India) – BE, Mechanical Engineering (2012–2016)
+
+⸻
+
+Certifications
+	•	Agile Project Management – Google (2025)
+	•	AI Product Management – Duke University (2025)
+	•	Google AI Essentials – Google (2025)
+	•	Supply Chain Management – USC Marshall School of Business (2019)
