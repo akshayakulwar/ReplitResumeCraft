@@ -1,0 +1,43 @@
+Case Study: ERP–Shopify Integration for Multi-Brand Onboarding
+
+Context
+
+Flip, an e-commerce platform valued at $1B, needed to rapidly scale operations and onboard thousands of brands. The challenge was to integrate its custom ERP system with Shopify, ensuring seamless product sync, order flow, and tracking for 5,000+ vendors.
+
+Problem
+
+Brand onboarding was slow and error-prone due to manual sync processes. This led to:
+	•	20% fulfillment delays caused by order-sync errors
+	•	High dependency on Ops teams for manual reconciliation
+	•	Lack of visibility into order status across 500+ global couriers
+
+Approach & Process
+	1.	Discovery & Requirements Gathering
+	•	Conducted stakeholder interviews with Ops, CX, and vendor teams to identify recurring pain points.
+	•	Mapped workflows in Miro and validated requirements in Confluence.
+	2.	Solution Design
+	•	Partnered with engineers to design API integration using Canal/Convictional middleware for Shopify–ERP data sync.
+	•	Designed order-tracking modules via Ship24 & 17Track APIs, resolving multi-courier visibility gaps.
+	3.	Execution & Collaboration
+	•	Managed global Agile sprints using Jira & MS Project, aligning backend, QA, and UI/UX teams.
+	•	Conducted UAT with cross-functional stakeholders to validate workflows and ensure high reliability.
+
+Implementation
+	•	Integrated ERP with Shopify, enabling real-time product and order sync for 5,000+ brands.
+	•	Built order-tracking dashboards in Looker, surfacing KPIs like fill rate, stockouts, and SLA compliance.
+	•	Created Appcues onboarding flows and interactive guides to help brands self-activate Ads, Deals, and Earnings tools.
+
+Outcomes
+	•	Onboarded 5,000+ brands and 300,000 SKUs in 15 months.
+	•	Boosted fulfillment speed and accuracy by 35%.
+	•	Improved customer satisfaction scores (CSAT +20%) through proactive delivery visibility.
+	•	Reduced Ops workload by automating 1,000+ support tickets monthly.
+
+Real-World Impact
+
+This integration blueprint is scalable to any multi-vendor marketplace, enabling operational efficiency, faster merchant onboarding, and higher customer trust. The framework can be applied to e-commerce, logistics, or SaaS platforms dealing with large partner ecosystems.
+
+Learnings
+	•	Early cross-team alignment cut design misalignment by 40%, saving weeks of rework.
+	•	Building self-service enablement flows reduced vendor onboarding time by 25%.
+	•	Learned the value of embedding analytics (Looker, Mixpanel) early in the rollout to monitor adoption and iterate faster.
