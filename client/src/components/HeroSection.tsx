@@ -12,7 +12,7 @@ export function HeroSection({ onViewCaseStudies, onContact }: HeroSectionProps) 
     { label: 'Product Launches', value: '5+' },
     { label: 'Conversion Lift', value: '+25%' },
     { label: 'Revenue Impact', value: '$250k+' },
-    { label: 'Team Efficiency', value: '+40hrs/week' }
+    { label: 'Brands Scaled', value: '5,000+' }
   ];
 
   return (
