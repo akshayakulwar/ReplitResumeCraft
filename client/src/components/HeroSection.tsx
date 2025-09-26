@@ -9,10 +9,11 @@ interface HeroSectionProps {
 
 export function HeroSection({ onViewCaseStudies, onContact }: HeroSectionProps) {
   const kpis = [
-    { label: 'Product Launches', value: '5+' },
-    { label: 'Conversion Lift', value: '+25%' },
-    { label: 'Revenue Impact', value: '$250k+' },
-    { label: 'Brands Scaled', value: '5,000+' }
+    { label: 'People Joined', value: '16.5M' },
+    { label: 'Video Views', value: '5B' },
+    { label: 'Engagements', value: '22B' },
+    { label: 'Active Brands', value: '12k' },
+    { label: 'Brand Sales', value: '$375M' }
   ];
 
   return (
@@ -62,7 +63,7 @@ export function HeroSection({ onViewCaseStudies, onContact }: HeroSectionProps) 
           </div>
 
           {/* Animated KPI Counters */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-16 max-w-3xl mx-auto">
+          <div className="grid grid-cols-2 lg:grid-cols-5 gap-6 mt-16 max-w-4xl mx-auto">
             {kpis.map((kpi, index) => (
               <div 
                 key={kpi.label}
